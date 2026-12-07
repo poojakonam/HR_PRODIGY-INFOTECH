@@ -1,52 +1,82 @@
-# Task 01 – Text Generation with GPT-2
+# Prodigy Infotech – Generative AI Internship
 
-## Internship
-Generative AI Internship – Prodigy Infotech
+This repository contains the tasks completed as part of my Generative AI Internship at Prodigy Infotech.
 
-## Project Overview
-This project focuses on generating coherent and contextually relevant text using the GPT-2 pre-trained language model.
+## Tasks Completed
 
-The GPT-2 model is fine-tuned using a custom text dataset to generate text based on a given prompt.
+### Task 1: Text Generation with GPT-2
+- Implemented text generation using the GPT-2 language model.
+- Prepared a custom text dataset.
+- Tokenized the dataset and fine-tuned the GPT-2 model.
+- Generated text based on a given prompt.
 
-## Objectives
-- Understand the GPT-2 language model.
-- Load a pre-trained GPT-2 model.
-- Prepare and tokenize a custom dataset.
-- Fine-tune GPT-2 using the custom dataset.
-- Generate text using user-defined prompts.
+**Files:**
+- `Task_01_GPT2_Text_Generation.ipynb`
+- `dataset.txt`
+
+### Task 2: Image Generation using Stable Diffusion
+- Implemented AI image generation using Stable Diffusion.
+- Used the pre-trained Stable Diffusion v1.5 model.
+- Generated an AI image based on a text prompt.
+
+**Files:**
+- `TASK_2_Image_Generation.ipynb`
+- `AI_Generated_Image.png`
+
+### Task 3: Text Generation using Markov Chains
+- Implemented a text generation system using Markov Chains.
+- Built a Markov model based on consecutive words.
+- Generated new text using randomly selected word sequences.
+
+**File:**
+- `TASK_03_Text_Generation_Markov_Chains.ipynb`
+
+### Task 4: Image-to-Image Translation using cGAN (pix2pix)
+- Explored image-to-image translation using a pix2pix-style Conditional GAN.
+- Used the Facades dataset for paired image training.
+- Implemented Generator and Discriminator models.
+- Generated and compared input, original, and generated images.
+
+**Files:**
+- `TASK_4_IMAGE_TO_IMAGE_TRANSLATION.ipynb`
+- `Task_4_Output.png`
 
 ## Technologies Used
 - Python
 - Google Colab
+- TensorFlow
+- Keras
 - GPT-2
-- Hugging Face Transformers
-- PyTorch
+- Stable Diffusion
+- Markov Chains
+- Generative Adversarial Networks (GAN)
+- Matplotlib
+- NumPy
 
-## Dataset
-A custom text dataset related to Artificial Intelligence and Machine Learning was created and used for fine-tuning.
+## Learning Outcomes
+- Learned the basics of Generative AI.
+- Practiced text generation and image generation.
+- Understood Markov Chain-based text generation.
+- Explored image-to-image translation using GAN architecture.
+- Gained practical experience with Python and deep learning tools.
 
-## Implementation Steps
-1. Installed required libraries.
-2. Created a custom text dataset.
-3. Loaded the GPT-2 model and tokenizer.
-4. Prepared and tokenized the dataset.
-5. Fine-tuned the GPT-2 model.
-6. Generated text using an input prompt.
-7. Saved the fine-tuned model.
+## Repository Structure
 
-## Sample Input
-Artificial Intelligence
-
-## Output
-The fine-tuned GPT-2 model generated text based on the given prompt.
-
-## Project Files
-- `Task_01_GPT2_Text_Generation.ipynb` – Complete implementation.
-- `dataset.txt` – Custom training dataset.
-- `README.md` – Project documentation.
+```text
+HR_PRODIGY-INFOTECH/
+│
+├── Task_01_GPT2_Text_Generation.ipynb
+├── dataset.txt
+├── TASK_2_Image_Generation.ipynb
+├── AI_Generated_Image.png
+├── TASK_03_Text_Generation_Markov_Chains.ipynb
+├── TASK_4_IMAGE_TO_IMAGE_TRANSLATION.ipynb
+├── Task_4_Output.png
+└── README.md
+```
 
 ## Conclusion
-Successfully implemented a text generation system using GPT-2 and fine-tuned it on a custom dataset.
 
-## Internship Task
-Task 01 – Text Generation with GPT-2
+Successfully completed four Generative AI internship tasks involving text generation, image generation, Markov Chains, and image-to-image translation.
+
+Thank you to Prodigy Infotech for providing this learning opportunity.
