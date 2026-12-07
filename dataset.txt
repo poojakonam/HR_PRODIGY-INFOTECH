@@ -1,0 +1,11 @@
+
+Artificial Intelligence is changing the world.
+Machine learning helps computers learn from data.
+Deep learning is a part of machine learning.
+Generative AI can create text, images and videos.
+GPT-2 is a transformer-based language model.
+It can generate meaningful text from a given prompt.
+Natural Language Processing helps computers understand human language.
+Python is widely used for artificial intelligence.
+Technology makes our daily life easier.
+The future of artificial intelligence is very promising.
